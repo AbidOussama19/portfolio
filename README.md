@@ -79,7 +79,7 @@ My objective is to contribute to the transformation of Industry 4.0 through effi
 <hr />
 
 <h2>📞 Contact</h2>
-<p>Email: your.email@example.com</p>
+<p>Email: abidoussama615@gmail.com</p>
 <p>LinkedIn: linkedin.com/in/Oussama-abid</p>
 <p>GitHub: </p>
 
