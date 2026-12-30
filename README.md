@@ -7,3 +7,8 @@ Ouvrez [index.html](index.html) localement dans un navigateur après télécharg
 La démonstration de surveillance OT utilise trois adresses simulées et un inventaire fixe. Elle illustre la règle de comparaison du projet Python. Les autres fiches présentent des travaux en automatique, en robotique et en diagnostic.
 
 [LinkedIn](https://www.linkedin.com/in/oussama-abid-ot/) · [Contact](mailto:abidoussama615@gmail.com)
+
+## Documentation technique en anglais
+
+- [Laboratoire IT/OT et matrice des flux](projects/it-ot-lab/README.md)
+- [Inventaire passif et exemple Python hors ligne](projects/passive-inventory/README.md)
